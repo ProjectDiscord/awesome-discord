@@ -95,6 +95,7 @@
 **[Back To Top](#-contents)**
 
 - [Alternatives to MEE6](https://www.alternativestomee6.com/) - A list of Discord bots that can be used in place of MEE6.
+- [BdfdAPI](https://bdfdapi.xyz) - Free API for Bot Designer for Discord (BDFD) developers: welcome/rank/leaderboard cards, captcha, ticket transcripts, quotes and reminders. No API key needed.
 - [All Discord Permissions](https://discordapi.com/permissions) - A list of all the permissions available for users.
 - [Discord Tools](https://discordtools.io/) - A collection of Discord tools for power users to analyse your guilds, get information on snowflakes, or even see the current status of Discord. Get the number of guilds your account is in, see how many servers you own, moderate, and are partnered with, and show lists of all servers in the categories above as well as a list of all servers.
 - [Discord Lookup](https://discordlookup.com/) - Easy to use tool to lookup users, guilds, invites, and get information about your guild list with stats, server experiment rollouts, features, and permissions view.
